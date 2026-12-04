@@ -1,4 +1,4 @@
-# CLAUDE.md — Project Context for AI Tools
+# AGENTS.md — Project Context for AI Tools
 
 ## Project: MCP Zero-Trust Proxy
 
@@ -56,7 +56,7 @@ cd landing-page && vercel --prod --yes
 ## Package Map
 
 ```
-cmd/mcpproxy/main.go          — Entry point, wires all components, tier enforcement
+cmd/mcpproxy/main.go          — Entry point, wires all components
 internal/
   auth/                        — OAuth 2.1 PKCE, GitHub/Google/OIDC providers, session store
   proxy/                       — HTTP handler, reverse proxy, JSON-RPC parser, SSE, pipeline, CORS
@@ -86,10 +86,10 @@ landing-page/                  — Static site on Vercel (index.html, SEO files)
 
 ## Research Findings (Phase 1 — 2026-03-19)
 
-- **Pain:** 15 genuine developer complaints (active breaches, 220K+ exposed instances, 30 CVEs in 60 days)
+- **Pain:** 14 genuine developer complaints (`docs/research/GO-NO-GO-BRIEF.md`; active breaches, 220K+ exposed instances, 30 CVEs in 60 days)
 - **Competition:** No turnkey competitor (simple + enterprise + transparent pricing). IBM ContextForge closest but needs K8s.
 - **Ecosystem:** 52M+/mo PyPI downloads, ~4K+ servers. Auth added to spec but optional.
-- **Decision: GO** — all 5 kill criteria passed. Pivoted to open-source (MIT) with consulting lead-gen monetization.
+- **Decision: CONDITIONAL GO** — 3 PASS, 2 CAUTION, 0 FAIL (`docs/research/GO-NO-GO-BRIEF.md`). Pivoted to open-source (MIT) with consulting lead-gen monetization.
 
 ## Tech Stack
 
